@@ -25,8 +25,6 @@ sections:
       - Kotlin Multiplatform
       - Django
       - Sveltia CMS
-      - Docker
-      - Terraform
       - AWS
       - Azure
     topics:
