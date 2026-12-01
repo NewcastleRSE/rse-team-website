@@ -30,7 +30,6 @@ sections:
       - AWS
       - Azure
     topics:
-      - Mobile Apps & App Store Publishing
       - Clinical Research Software & Remote Trials
       - AI & Agentic Development
       - Open Source
