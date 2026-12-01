@@ -40,7 +40,9 @@ sections:
       - Film & Video Editing
 ---
 
-Imre joined the team in 2022 and leads its mobile development, building iPhone and Android apps for research. Much of his work is clinical and medical software, alongside a growing focus on how research software engineers can put AI to good use.
+Imre joined the team in 2022 and leads its mobile development, building iPhone and Android apps for research.
+
+His primary focus is clinical and medical software, alongside a growing interest in how research software engineers can put AI to good use.
 
 ## Research software
 
