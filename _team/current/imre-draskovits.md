@@ -20,25 +20,38 @@ sections:
       - Swift
       - Kotlin
       - Python
-      - TypeScript
     software:
       - SwiftUI
       - Jetpack Compose
+      - Kotlin Multiplatform
+      - Compose Multiplatform
+      - Xcode
+      - Android Studio
       - Django
+      - PostgreSQL
+      - Eleventy
+      - Sveltia CMS
       - Docker
+      - Terraform
       - AWS
       - Azure
+      - GitHub Actions
+      - Sentry
+      - AI Coding Agents
     topics:
       - iPhone & Android Apps
       - Clinical & Medical Research Software
+      - Remote Clinical Trials
       - AI in Research Software Engineering
-      - Offline-First Data Capture
+      - Agentic Development
       - App Store Publishing
+      - Open Source
     interests:
       - Generative AI
       - LLMs
-      - Photography
-      - Photo Editing
+      - Drones
+      - Video Editing
+      - Film
 ---
 
 Imre joined the team in 2022 and leads its mobile development, designing and building iPhone and Android apps for research and publishing them to the App Store and Google Play. Much of his work is clinical and medical research software, and he increasingly works on how research software engineers can put AI to good use.
@@ -53,7 +66,7 @@ With Frances Turner and Carol Booth, Imre co-authored [A Practical Approach to B
 
 ## Community and teaching
 
-Imre is a Carpentries instructor and trainer, and has taught Unix shell, Git and Python to postgraduates and researchers since 2020. He co-leads the Advanced Compute Special Interest Group and served on the conference committee for RSECon24.
+Imre is a Carpentries instructor and trainer, and has taught Unix shell, Git and Python to postgraduates and researchers since 2020. He co-leads the Advanced Compute Special Interest Group and served on the conference committee for RSECon24. He also contributed the [Hungarian localisation](https://github.com/sveltia/sveltia-cms/pull/1167) of Sveltia CMS, an open-source content management system.
 
 ## Background
 
