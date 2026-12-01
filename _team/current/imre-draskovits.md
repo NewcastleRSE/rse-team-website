@@ -4,8 +4,13 @@ layout: cv
 sections:
   image: imre-draskovits.jpg
   webpage:
-    name: GitHub
-    link: https://github.com/notimre/
+    name: LinkedIn
+    link: https://www.linkedin.com/in/imre
+  links:
+    - name: ORCID
+      link: https://orcid.org/0009-0000-3272-4765
+    - name: GitHub
+      link: https://github.com/imre
   role: Research Software Engineer
   education:
     degree: Computer Science
@@ -14,24 +19,42 @@ sections:
     programming:
       - Swift
       - Kotlin
+      - Python
+      - TypeScript
     software:
       - SwiftUI
       - Jetpack Compose
+      - Django
+      - Docker
+      - AWS
       - Azure
     topics:
-      - iOS & Mac
+      - iPhone & Android Apps
+      - Clinical & Medical Research Software
+      - AI in Research Software Engineering
+      - Offline-First Data Capture
       - App Store Publishing
-      - Open Source
     interests:
       - Generative AI
       - LLMs
-      - Photo Editing
       - Photography
+      - Photo Editing
 ---
 
-Since joining in 2022, Imre has been working to move the RSE Web and Mobile Team towards an exciting new direction. Having a diverse background in mobile app development, he specialises in Apple mobile phone applications.
+Imre joined the team in 2022 and leads its mobile development, designing and building iPhone and Android apps for research and publishing them to the App Store and Google Play. Much of his work is clinical and medical research software, and he increasingly works on how research software engineers can put AI to good use.
 
-Imre is actively leading the development and maintenance of mobile phone applications for seven University research initiatives.
+## Research software
 
-Having spent the past 6 years in software development, a key-factor in his career was working at a consulting firm; where he kick-started his career in mobile app development for an industry leading financial firm.
+Imre built the iPhone and iPad app for OrQA, which helps transplant teams assess organ quality and was nominated for an NHS award, and TRipple, the app behind Newcastle University's tinnitus sound therapy trials, which participants complete entirely from their own phones. Both projects have featured on BBC News. He also developed NU Signoffs, a sign-off forms app for the School of Medicine on iPhone and Android, and the smartphone app behind an eight-week climate action field experiment with the University of Leeds, published in npj Climate Action in 2025. He is currently the website developer for [LIL-ECHOES](https://lil-echoes.eu), a £3m Horizon Europe project led by Newcastle University that explores culture in virtual worlds.
 
+## AI in research software engineering
+
+With Frances Turner and Carol Booth, Imre co-authored [A Practical Approach to Building AI Capability in Academic Research Software Engineering](https://doi.org/10.1109/eScience70237.2026.00166), which he presented as a talk and a poster at the IEEE International Conference on eScience 2026 in Naples. He is working towards the AWS Certified Generative AI Developer – Professional certification in 2027.
+
+## Community and teaching
+
+Imre is a Carpentries instructor and trainer, and has taught Unix shell, Git and Python to postgraduates and researchers since 2020. He co-leads the Advanced Compute Special Interest Group and served on the conference committee for RSECon24.
+
+## Background
+
+Before joining the University, Imre worked in software consultancy, building native iOS apps for clients in finance and healthcare.
