@@ -53,6 +53,9 @@
                           {% if page.sections.webpage %}
                           <h5 class="mg-top-24px">Links</h5>
                           <small><a href="{{ page.sections.webpage.link }}">{{ page.sections.webpage.name }}</a></small>
+                          {% for extra in page.sections.links %}
+                          <br /><small><a href="{{ extra.link }}">{{ extra.name }}</a></small>
+                          {% endfor %}
                           {% endif %}
                         </div>
                       </div>
