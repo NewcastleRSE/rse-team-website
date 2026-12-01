@@ -49,7 +49,7 @@ Imre built the iPhone and iPad app for OrQA, which helps transplant teams assess
 
 ## AI in research software engineering
 
-With Frances Turner and Carol Booth, Imre co-authored [A Practical Approach to Building AI Capability in Academic Research Software Engineering](https://doi.org/10.1109/eScience70237.2026.00166), which he presented as a talk and a poster at the IEEE International Conference on eScience 2026 in Naples. He is working towards the AWS Certified Generative AI Developer – Professional certification in 2027.
+With Frances Turner and Carol Booth, Imre co-authored [A Practical Approach to Building AI Capability in Academic Research Software Engineering](https://doi.org/10.1109/eScience70237.2026.00166), which he presented as a talk and a poster at the IEEE International Conference on eScience 2026 in Naples. He is a 2027 Fellow of the Institute for Research Software; his fellowship, "Translators, not passengers", builds and shares practical guidance for research software engineers working with AI tools. He is working towards the AWS Certified Generative AI Developer – Professional certification in 2027.
 
 ## Community and teaching
 
