@@ -22,52 +22,28 @@ sections:
       - Python
     software:
       - SwiftUI
-      - Jetpack Compose
       - Kotlin Multiplatform
-      - Compose Multiplatform
-      - Xcode
-      - Android Studio
       - Django
-      - PostgreSQL
-      - Eleventy
       - Sveltia CMS
       - Docker
       - Terraform
       - AWS
       - Azure
-      - GitHub Actions
-      - Sentry
-      - AI Coding Agents
     topics:
-      - iPhone & Android Apps
-      - Clinical & Medical Research Software
-      - Remote Clinical Trials
-      - AI in Research Software Engineering
-      - Agentic Development
-      - App Store Publishing
+      - Mobile Apps & App Store Publishing
+      - Clinical Research Software & Remote Trials
+      - AI & Agentic Development
       - Open Source
     interests:
       - Generative AI
-      - LLMs
       - Drones
-      - Video Editing
-      - Film
+      - Film & Video Editing
 ---
 
-Imre joined the team in 2022 and leads its mobile development, designing and building iPhone and Android apps for research and publishing them to the App Store and Google Play. Much of his work is clinical and medical research software, and he increasingly works on how research software engineers can put AI to good use.
+Imre joined the team in 2022 and leads its mobile development, building iPhone and Android apps for research. Much of his work is clinical and medical software, alongside a growing focus on how research software engineers can put AI to good use.
 
-## Research software
+He built the iPhone and iPad app for OrQA, an NHS award-nominated tool that helps transplant teams assess organ quality, and TRipple, which runs Newcastle University's tinnitus sound therapy trials from participants' own phones; both have featured on BBC News. Other work includes NU Signoffs for the School of Medicine, the software behind a climate action field experiment published in npj Climate Action, and the website for [LIL-ECHOES](https://lil-echoes.eu), a Horizon Europe project.
 
-Imre built the iPhone and iPad app for OrQA, which helps transplant teams assess organ quality and was nominated for an NHS award, and TRipple, the app behind Newcastle University's tinnitus sound therapy trials, which participants complete entirely from their own phones. Both projects have featured on BBC News. He also developed NU Signoffs, a sign-off forms app for the School of Medicine on iPhone and Android, and the smartphone app behind an eight-week climate action field experiment with the University of Leeds, published in npj Climate Action in 2025. He is currently the website developer for [LIL-ECHOES](https://lil-echoes.eu), a £3m Horizon Europe project led by Newcastle University that explores culture in virtual worlds.
+Imre is a 2027 Fellow of the Institute for Research Software and, with Frances Turner and Carol Booth, co-author of [A Practical Approach to Building AI Capability in Academic Research Software Engineering](https://doi.org/10.1109/eScience70237.2026.00166), presented at IEEE eScience 2026. He is working towards the AWS Certified Generative AI Developer – Professional certification.
 
-## AI in research software engineering
-
-With Frances Turner and Carol Booth, Imre co-authored [A Practical Approach to Building AI Capability in Academic Research Software Engineering](https://doi.org/10.1109/eScience70237.2026.00166), which he presented as a talk and a poster at the IEEE International Conference on eScience 2026 in Naples. He is a 2027 Fellow of the Institute for Research Software; his fellowship, "Translators, not passengers", builds and shares practical guidance for research software engineers working with AI tools. He is working towards the AWS Certified Generative AI Developer – Professional certification in 2027.
-
-## Community and teaching
-
-Imre is a Carpentries instructor and trainer, and has taught Unix shell, Git and Python to postgraduates and researchers since 2020. He co-leads the Advanced Compute Special Interest Group and served on the conference committee for RSECon24. He also contributed the [Hungarian localisation](https://github.com/sveltia/sveltia-cms/pull/1167) of Sveltia CMS, an open-source content management system.
-
-## Background
-
-Before joining the University, Imre worked in software consultancy, building native iOS apps for clients in finance and healthcare.
+He is a Carpentries instructor and trainer, co-leads the Advanced Compute Special Interest Group, served on the RSECon24 conference committee, and contributed the [Hungarian localisation](https://github.com/sveltia/sveltia-cms/pull/1167) of Sveltia CMS.
