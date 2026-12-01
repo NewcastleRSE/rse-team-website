@@ -2,7 +2,7 @@
 title: Imre Draskovits
 layout: cv
 sections:
-  image: imre.png
+  image: imre-draskovits.jpg
   webpage:
     name: GitHub
     link: https://github.com/notimre/
