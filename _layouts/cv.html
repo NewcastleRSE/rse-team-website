@@ -50,9 +50,18 @@
                           <small><b>Topics: </b>{{page.sections.skills.topics | join: ", " }}</small>
                           <h5 class="mg-top-24px">Interests</h5>
                           <small>{{ page.sections.skills.interests | join: ", " }}</small>
-                          {% if page.sections.webpage %}
+                          {% assign profile_links = page.sections.links %}
+                          {% unless profile_links.size > 0 %}
+                            {% if page.sections.webpage %}
+                              {% assign profile_links = '' | split: ',' | push: page.sections.webpage %}
+                            {% endif %}
+                          {% endunless %}
+                          {% if profile_links.size > 0 %}
                           <h5 class="mg-top-24px">Links</h5>
-                          <small><a href="{{ page.sections.webpage.link }}">{{ page.sections.webpage.name }}</a></small>
+                          {% for profile_link in profile_links %}
+                          {% unless forloop.first %}<br />{% endunless %}
+                          <small><a href="{{ profile_link.link }}">{{ profile_link.name }}</a></small>
+                          {% endfor %}
                           {% endif %}
                         </div>
                       </div>

@@ -3,9 +3,13 @@ title: Imre Draskovits
 layout: cv
 sections:
   image: imre-draskovits.jpg
-  webpage:
-    name: GitHub
-    link: https://github.com/imre
+  links:
+    - name: LinkedIn
+      link: https://www.linkedin.com/in/imre
+    - name: ORCID
+      link: https://orcid.org/0009-0000-3272-4765
+    - name: GitHub
+      link: https://github.com/imre
   role: Research Software Engineer
   education:
     degree: Computer Science
