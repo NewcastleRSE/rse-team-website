@@ -51,4 +51,4 @@ Imre is a 2027 Fellow of the Institute for Research Software and, with Frances T
 
 ## Community and teaching
 
-He is a Carpentries instructor and trainer, co-leads the High-Performance Computing & DevOps Special Interest Group, served on the RSECon24 conference committee, and contributed the [Hungarian localisation](https://github.com/sveltia/sveltia-cms/pull/1167) of Sveltia CMS.
+He is a Carpentries instructor and trainer, co-leads the High-Performance Computing & DevOps Special Interest Group, served on the RSECon24 conference committee, and contributed the [Hungarian localisation](https://github.com/sveltia/sveltia-cms/discussions/1217) of Sveltia CMS.
